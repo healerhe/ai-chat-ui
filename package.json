@@ -1,0 +1,21 @@
+{
+  "name": "webx-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stencil + Vue 3 项目模板",
+  "scripts": {
+    "build:stencil": "pnpm --filter stencil-components build",
+    "test:lit": "pnpm --filter lit-components test",
+    "build:vue": "pnpm --filter vue3-app build",
+    "dev:vue": "pnpm --filter vue3-app dev",
+    "dev:stencil": "pnpm --filter stencil-components dev",
+    "dev:lit": "pnpm --filter lit-components dev",
+    "dev": "pnpm run dev:vue",
+    "build": "pnpm run build:stencil && pnpm run build:vue",
+    "test:vue": "pnpm --filter vue3-app test",
+    "lint:vue": "pnpm --filter vue3-app lint"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

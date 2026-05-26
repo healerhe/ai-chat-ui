@@ -1,0 +1,11 @@
+:host {
+  display: block;
+}
+
+:host(.layout-footer) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--sm-padding-lg);
+  background: var(--sm-color-bg-layout);
+}

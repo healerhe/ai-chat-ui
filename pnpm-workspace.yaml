@@ -1,0 +1,10 @@
+packages:
+  - 'stencil-components'
+  - 'stencil-components/vue-library'
+  - 'lit-components'
+  - 'vue3-app'
+allowBuilds:
+  '@parcel/watcher': false
+  esbuild: true
+  unrs-resolver: set this to true or false
+  vue-demi: true

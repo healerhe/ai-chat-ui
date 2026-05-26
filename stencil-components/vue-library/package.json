@@ -1,0 +1,12 @@
+{
+  "name": "stencil-components-vue",
+  "version": "1.0.0",
+  "main": "lib/components.ts",
+  "types": "lib/components.d.ts",
+  "exports": {
+    ".": {
+      "import": "./lib/components.ts",
+      "types": "./lib/components.d.ts"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+:host {
+  display: block;
+}
+
+:host(.layout-sider) {
+  width: var(--sider-width, 200px);
+  transition: width 0.2s;
+  background: var(--sm-color-bg-container);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+:host(.layout-sider-collapsed) {
+  width: var(--collapsed-width, 80px);
+}
+
+.layout-sider-content {
+  flex: 1;
+}
+
+.layout-sider-trigger {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  cursor: pointer;
+  user-select: none;
+}
+
+.layout-sider-arrow {
+  font-size: 16px;
+  color: var(--sm-color-text-secondary);
+}

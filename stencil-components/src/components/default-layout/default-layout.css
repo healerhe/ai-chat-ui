@@ -1,0 +1,104 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.default-layout {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.default-layout-header {
+  border-bottom: 1px solid var(--sm-color-border);
+}
+
+.default-layout-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.default-layout-logo-img {
+  height: 32px;
+}
+
+.default-layout-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.default-layout-header-center {
+  flex: 1;
+}
+
+.default-layout-header-right {
+  display: flex;
+  align-items: center;
+}
+
+.default-layout-body {
+  display: flex;
+  flex: 1;
+}
+
+.default-layout-sider-left-wrapper,
+.default-layout-sider-right-wrapper {
+  display: flex;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.default-layout-sider-left {
+  flex: 1;
+  background: var(--sm-color-bg-container);
+}
+
+.default-layout-sider-right {
+  flex: 1;
+  background: var(--sm-color-bg-container);
+}
+
+/* 拖动手柄样式 */
+.sider-drag-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  cursor: col-resize;
+  z-index: 10;
+  transition: background-color 0.2s;
+}
+
+.sider-drag-handle:hover,
+.sider-drag-handle:active {
+  background-color: var(--sm-color-primary, #1890ff);
+}
+
+.sider-drag-handle-left {
+  right: 0;
+  border-right: 1px solid var(--sm-color-border);
+}
+
+.sider-drag-handle-right {
+  left: 0;
+  border-left: 1px solid var(--sm-color-border);
+}
+
+.default-layout-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.default-layout-content {
+  flex: 1;
+}
+
+.default-layout-footer {
+  background: var(--sm-color-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid var(--sm-color-border);
+}

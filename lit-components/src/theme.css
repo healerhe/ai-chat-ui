@@ -1,0 +1,306 @@
+/**
+ * 布局主题变量 
+ * 支持通过 CSS 变量自定义主题
+ */
+
+:root,
+[data-theme='light'] {
+  --sm-color-primary: #1890ff;
+  --sm-color-success: #52c41a;
+  --sm-color-warning: #faad14;
+  --sm-color-error: #f5222d;
+  --sm-color-info: #1890ff;
+
+  --sm-color-text: rgba(0, 0, 0, 0.85);
+  --sm-color-text-secondary: rgba(0, 0, 0, 0.45);
+  --sm-color-text-disabled: rgba(0, 0, 0, 0.25);
+  --sm-color-text-inverse: #fff;
+
+  --sm-color-bg: #fff;
+  --sm-color-bg-container: #fff;
+  --sm-color-bg-elevated: #fff;
+  --sm-color-bg-layout: #f0f2f5;
+  --sm-color-bg-hover: rgba(0, 0, 0, 0.04);
+  --sm-color-bg-active: rgba(0, 0, 0, 0.06);
+
+  --sm-color-primary-hover: #40a9ff;
+  --sm-color-primary-active: #096dd9;
+  --sm-color-secondary: #6c757d;
+  --sm-color-secondary-hover: #5a6268;
+  --sm-color-danger: #ff4d4f;
+  --sm-color-danger-hover: #ff7875;
+
+  --sm-btn-padding-sm: 4px 12px;
+  --sm-btn-padding-md: 6px 16px;
+  --sm-btn-padding-lg: 8px 20px;
+  --sm-btn-font-size-sm: 12px;
+  --sm-btn-font-size-md: 14px;
+  --sm-btn-font-size-lg: 16px;
+  --sm-btn-button-hover-color: rgba(38,49,72,.06);
+  --sm-btn-button-focus-color: #3964fe;
+
+
+  --sm-color-border: #d9d9d9;
+  --sm-color-border-secondary: #f0f0f0;
+  --sm-border-radius: 2px;
+  --sm-border-radius-lg: 4px;
+  --sm-padding: 16px;
+  --sm-padding-lg: 24px;
+  --sm-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --sm-box-shadow-header: 0px 1px 0px 0px rgba(0, 0, 0, 0.12);
+
+  --sm-ai-color-text: #1a1a1a;
+  --sm-ai-color-muted: #6b7280;
+  --sm-ai-color-border: #e9ecef;
+  --sm-ai-color-user-bg: #0084ff;
+  --sm-ai-color-user-text: #ffffff;
+  --sm-ai-color-assistant-bg: #ffffff;
+  --sm-ai-color-input-bg: #ffffff;
+  --sm-ai-color-input-focus: #0084ff;
+  --sm-ai-color-btn-bg: #0084ff;
+  --sm-ai-color-btn-hover: #0075e5;
+  --sm-ai-color-btn-disabled: #9ca3af;
+
+  --sm-ai-panel-border: #dce6f4;
+  --sm-ai-panel-bg: #ffffff;
+  --sm-ai-panel-shadow: 0 12px 32px rgba(64, 102, 152, 0.14);
+  --sm-ai-panel-header-border: #e8edf6;
+  --sm-ai-panel-title: #173457;
+  --sm-ai-panel-btn-border: #d6e1f1;
+  --sm-ai-panel-btn-text: #2c4a72;
+  --sm-ai-panel-btn-hover-bg: #f6f9ff;
+  --sm-ai-panel-body-bg: #f8fbff;
+  --sm-ai-panel-media-bg: #edf3fb;
+
+  --sm-ai-action-btn-border: rgba(37, 99, 235, 0.28);
+  --sm-ai-action-btn-bg: #ffffff;
+  --sm-ai-action-btn-text: #245abf;
+  --sm-ai-action-btn-hover-bg: #f2f7ff;
+  --sm-ai-action-btn-hover-border: rgba(37, 99, 235, 0.42);
+  --sm-ai-action-btn-hover-text: #194ea8;
+
+  --sm-ai-sender-surface-bg: #ffffff;
+  --sm-ai-sender-surface-border: #e4e9f1;
+  --sm-ai-sender-surface-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+  --sm-ai-sender-icon-bg: #e5e7ebb2;
+  --sm-ai-sender-jump-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --sm-ai-sender-jump-hover-shadow: 0 4px 10px rgba(15, 23, 42, 0.12);
+  --sm-ai-sender-input-disabled: #9ca3af;
+  --sm-ai-sender-send-text: #ffffff;
+  --sm-ai-sender-loading-border-base: #7eb8ff;
+  --sm-ai-sender-loading-border-active: #1ca7ff;
+  --sm-ai-sender-loading-pulse-glow: 0 0 0 4px rgba(28, 167, 255, 0.2), 0 0 14px rgba(28, 167, 255, 0.36);
+  --sm-ai-sender-loading-ring-shadow: 0 0 0 2px rgba(30, 112, 255, 0.18);
+  --sm-ai-sender-loading-trail: conic-gradient(
+    from 180deg,
+    transparent 0deg,
+    transparent 255deg,
+    rgba(29, 132, 255, 0.08) 280deg,
+    rgba(29, 132, 255, 0.44) 314deg,
+    rgba(86, 175, 255, 0.95) 340deg,
+    rgba(29, 132, 255, 0.2) 356deg,
+    transparent 360deg
+  );
+  --sm-ai-sender-loading-duration: 1.2s;
+  --sm-ai-sender-loading-direction: normal;
+
+  --sm-ai-welcome-text: #0f2747;
+  --sm-ai-welcome-desc: #4f6888;
+  --sm-ai-welcome-prompt-text: #27496f;
+  --sm-ai-welcome-hero-bg: radial-gradient(circle at top left, rgba(139, 212, 255, 0.34), transparent 26%),
+    radial-gradient(circle at top right, rgba(115, 103, 245, 0.22), transparent 28%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(233, 244, 255, 0.9));
+  --sm-ai-welcome-hero-border: rgba(207, 224, 245, 0.95);
+  --sm-ai-welcome-hero-shadow: 0 26px 70px rgba(84, 122, 176, 0.18);
+  --sm-ai-welcome-hero-overlay: linear-gradient(120deg, rgba(255, 255, 255, 0.22), transparent 30%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.2), transparent 60%);
+  --sm-ai-welcome-title-gradient: linear-gradient(90deg, #32c5ff 0%, #6a7dff 42%, #9b5cff 76%, #ff7aa2 100%);
+  --sm-ai-welcome-title-shadow: 0 0 22px rgba(95, 149, 255, 0.14);
+  --sm-ai-welcome-prompt-border: rgba(208, 222, 240, 0.95);
+  --sm-ai-welcome-prompt-bg: rgba(255, 255, 255, 0.92);
+  --sm-ai-welcome-prompt-shadow: 0 10px 30px rgba(125, 154, 194, 0.14);
+  --sm-ai-welcome-prompt-hover-border: rgba(127, 177, 240, 0.95);
+  --sm-ai-welcome-prompt-hover-shadow: 0 14px 36px rgba(96, 145, 214, 0.18);
+  --sm-ai-welcome-logo-shadow: drop-shadow(0 16px 26px rgba(89, 127, 181, 0.18));
+
+  --sm-ai-messages-scrollbar-thumb: linear-gradient(180deg, rgba(209, 213, 219, 0.92), rgba(156, 163, 175, 0.72));
+  --sm-ai-messages-scrollbar-thumb-border: rgba(229, 231, 235, 0.9);
+  --sm-ai-messages-scrollbar-thumb-inset: inset 0 0 0 1px rgba(15, 23, 42, 0.03);
+  --sm-ai-messages-scrollbar-thumb-hover: linear-gradient(180deg, rgba(156, 163, 175, 0.9), rgba(107, 114, 128, 0.72));
+  --sm-ai-messages-scrollbar-thumb-hover-shadow: 0 0 8px rgba(156, 163, 175, 0.3);
+  --sm-ai-messages-code-bg: #f8fafc;
+  --sm-ai-messages-inline-code-bg: rgba(15, 23, 42, 0.06);
+  --sm-ai-toolbar-text: #64748b;
+  --sm-ai-toolbar-hover-bg: rgba(15, 23, 42, 0.06);
+  --sm-ai-toolbar-hover-text: #334155;
+  --sm-ai-toolbar-active-text: #0f172a;
+
+  --sm-ai-panel-header-bg: linear-gradient(135deg, rgba(242, 248, 255, 0.9), rgba(250, 252, 255, 0.95));
+  --sm-ai-panel-placeholder-bg: repeating-linear-gradient(-45deg, rgba(129, 155, 191, 0.08), rgba(129, 155, 191, 0.08) 10px, rgba(129, 155, 191, 0.18) 10px, rgba(129, 155, 191, 0.18) 20px);
+
+  --sm-ai-sidebar-bg: #f9fafb;
+  --sm-ai-sidebar-text: #111827;
+  --sm-ai-sidebar-btn-bg: #ffffff;
+  --sm-ai-sidebar-btn-border: #e5e7eb;
+  --sm-ai-sidebar-btn-text: #111827;
+  --sm-ai-sidebar-shortcut-text: #6b7280;
+  --sm-ai-sidebar-icon-border: #e5e7eb;
+  --sm-ai-sidebar-group-title: #6b7280;
+  --sm-ai-sidebar-item-text: #111827;
+  --sm-ai-sidebar-item-hover-bg: #f1f3f5;
+  --sm-ai-sidebar-item-hover-border: #e5e7eb;
+  --sm-ai-sidebar-item-active-bg: #e0e7ff;
+  --sm-ai-sidebar-item-active-border: #3b82f6;
+  --sm-ai-sidebar-menu-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  --sm-ai-sidebar-danger-text: #dc2626;
+}
+
+[data-theme='dark'] {
+  --sm-color-primary: #1890ff;
+  --sm-color-success: #52c41a;
+  --sm-color-warning: #faad14;
+  --sm-color-error: #f5222d;
+  --sm-color-info: #1890ff;
+
+  --sm-color-text: #fff;
+  --sm-color-text-secondary: rgba(255, 255, 255, 0.65);
+  --sm-color-text-disabled: rgba(255, 255, 255, 0.25);
+  --sm-color-text-inverse: #001529;
+
+  --sm-color-bg: #001529;
+  --sm-color-bg-container: #001529;
+  --sm-color-bg-elevated: #1f1f1f;
+  --sm-color-bg-layout: #000c17;
+  --sm-color-bg-hover: rgba(255, 255, 255, 0.08);
+  --sm-color-bg-active: rgba(255, 255, 255, 0.12);
+
+  --sm-color-primary-hover: #40a9ff;
+  --sm-color-primary-active: #096dd9;
+  --sm-color-secondary: #6c757d;
+  --sm-color-secondary-hover: #5a6268;
+  --sm-color-danger: #ff4d4f;
+  --sm-color-danger-hover: #ff7875;
+
+  --sm-btn-padding-sm: 4px 12px;
+  --sm-btn-padding-md: 6px 16px;
+  --sm-btn-padding-lg: 8px 20px;
+  --sm-btn-font-size-sm: 12px;
+  --sm-btn-font-size-md: 14px;
+  --sm-btn-font-size-lg: 16px;
+  --sm-btn-button-hover-color: rgba(38,49,72,.06);
+  --sm-btn-button-focus-color: #3964fe;
+
+  --sm-color-border: rgba(255, 255, 255, 0.1);
+  --sm-color-border-secondary: rgba(255, 255, 255, 0.05);
+  --sm-border-radius: 2px;
+  --sm-border-radius-lg: 4px;
+  --sm-padding: 16px;
+  --sm-padding-lg: 24px;
+  --sm-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --sm-box-shadow-header: 0px 1px 0px 0px rgba(0, 0, 0, 0.15);
+
+  --sm-ai-color-text: #f3f6fb;
+  --sm-ai-color-muted: #9ba7bb;
+  --sm-ai-color-border: rgba(255, 255, 255, 0.14);
+  --sm-ai-color-user-bg: #2f8cff;
+  --sm-ai-color-user-text: #ffffff;
+  --sm-ai-color-assistant-bg: #1d2735;
+  --sm-ai-color-input-bg: #1a2330;
+  --sm-ai-color-input-focus: #4d97ff;
+  --sm-ai-color-btn-bg: #2f8cff;
+  --sm-ai-color-btn-hover: #5aa4ff;
+  --sm-ai-color-btn-disabled: #51617a;
+
+  --sm-ai-panel-border: rgba(255, 255, 255, 0.12);
+  --sm-ai-panel-bg: #141d2b;
+  --sm-ai-panel-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+  --sm-ai-panel-header-border: rgba(255, 255, 255, 0.1);
+  --sm-ai-panel-title: #d9e6ff;
+  --sm-ai-panel-btn-border: rgba(255, 255, 255, 0.16);
+  --sm-ai-panel-btn-text: #d0def5;
+  --sm-ai-panel-btn-hover-bg: rgba(255, 255, 255, 0.08);
+  --sm-ai-panel-body-bg: #172233;
+  --sm-ai-panel-media-bg: #223246;
+
+  --sm-ai-action-btn-border: rgba(99, 164, 255, 0.4);
+  --sm-ai-action-btn-bg: rgba(29, 43, 61, 0.92);
+  --sm-ai-action-btn-text: #9dc4ff;
+  --sm-ai-action-btn-hover-bg: rgba(43, 63, 87, 0.95);
+  --sm-ai-action-btn-hover-border: rgba(124, 184, 255, 0.5);
+  --sm-ai-action-btn-hover-text: #c4ddff;
+
+  --sm-ai-sender-surface-bg: #172233;
+  --sm-ai-sender-surface-border: rgba(255, 255, 255, 0.14);
+  --sm-ai-sender-surface-shadow: 0 8px 28px rgba(2, 6, 23, 0.45);
+  --sm-ai-sender-icon-bg: rgba(160, 177, 206, 0.58);
+  --sm-ai-sender-jump-shadow: 0 1px 2px rgba(2, 6, 23, 0.5);
+  --sm-ai-sender-jump-hover-shadow: 0 4px 10px rgba(2, 6, 23, 0.7);
+  --sm-ai-sender-input-disabled: #70809b;
+  --sm-ai-sender-send-text: #f3f6fb;
+  --sm-ai-sender-loading-border-base: #5d8dce;
+  --sm-ai-sender-loading-border-active: #45bfff;
+  --sm-ai-sender-loading-pulse-glow: 0 0 0 4px rgba(69, 191, 255, 0.26), 0 0 16px rgba(69, 191, 255, 0.4);
+  --sm-ai-sender-loading-ring-shadow: 0 0 0 2px rgba(83, 153, 255, 0.24);
+  --sm-ai-sender-loading-trail: conic-gradient(
+    from 180deg,
+    transparent 0deg,
+    transparent 250deg,
+    rgba(109, 178, 255, 0.12) 278deg,
+    rgba(109, 178, 255, 0.46) 312deg,
+    rgba(153, 210, 255, 0.96) 340deg,
+    rgba(109, 178, 255, 0.2) 356deg,
+    transparent 360deg
+  );
+  --sm-ai-sender-loading-duration: 1.2s;
+  --sm-ai-sender-loading-direction: normal;
+
+  --sm-ai-welcome-text: #dceaff;
+  --sm-ai-welcome-desc: #a8bddb;
+  --sm-ai-welcome-prompt-text: #c8daf2;
+  --sm-ai-welcome-hero-bg: radial-gradient(circle at top left, rgba(69, 117, 167, 0.35), transparent 26%),
+    radial-gradient(circle at top right, rgba(114, 87, 184, 0.24), transparent 28%),
+    linear-gradient(135deg, rgba(22, 32, 47, 0.98), rgba(30, 43, 62, 0.94));
+  --sm-ai-welcome-hero-border: rgba(99, 125, 158, 0.45);
+  --sm-ai-welcome-hero-shadow: 0 26px 70px rgba(2, 6, 23, 0.45);
+  --sm-ai-welcome-hero-overlay: linear-gradient(120deg, rgba(255, 255, 255, 0.07), transparent 30%),
+    radial-gradient(circle at 50% 50%, rgba(141, 174, 220, 0.1), transparent 60%);
+  --sm-ai-welcome-title-gradient: linear-gradient(90deg, #7bd6ff 0%, #7f9bff 42%, #b18eff 76%, #ff9db8 100%);
+  --sm-ai-welcome-title-shadow: 0 0 22px rgba(104, 150, 228, 0.24);
+  --sm-ai-welcome-prompt-border: rgba(122, 151, 187, 0.45);
+  --sm-ai-welcome-prompt-bg: rgba(21, 32, 47, 0.9);
+  --sm-ai-welcome-prompt-shadow: 0 10px 30px rgba(2, 6, 23, 0.45);
+  --sm-ai-welcome-prompt-hover-border: rgba(144, 181, 226, 0.62);
+  --sm-ai-welcome-prompt-hover-shadow: 0 14px 36px rgba(6, 14, 30, 0.55);
+  --sm-ai-welcome-logo-shadow: drop-shadow(0 16px 26px rgba(6, 14, 30, 0.58));
+
+  --sm-ai-messages-scrollbar-thumb: linear-gradient(180deg, rgba(95, 112, 139, 0.9), rgba(71, 86, 109, 0.78));
+  --sm-ai-messages-scrollbar-thumb-border: rgba(133, 157, 193, 0.24);
+  --sm-ai-messages-scrollbar-thumb-inset: inset 0 0 0 1px rgba(196, 214, 242, 0.06);
+  --sm-ai-messages-scrollbar-thumb-hover: linear-gradient(180deg, rgba(116, 136, 169, 0.95), rgba(91, 109, 139, 0.84));
+  --sm-ai-messages-scrollbar-thumb-hover-shadow: 0 0 8px rgba(97, 128, 173, 0.4);
+  --sm-ai-messages-code-bg: rgba(18, 29, 44, 0.92);
+  --sm-ai-messages-inline-code-bg: rgba(196, 214, 242, 0.12);
+  --sm-ai-toolbar-text: #8fa0bb;
+  --sm-ai-toolbar-hover-bg: rgba(255, 255, 255, 0.08);
+  --sm-ai-toolbar-hover-text: #dbe7fb;
+  --sm-ai-toolbar-active-text: #ffffff;
+
+  --sm-ai-panel-header-bg: linear-gradient(135deg, rgba(34, 51, 74, 0.95), rgba(25, 38, 56, 0.96));
+  --sm-ai-panel-placeholder-bg: repeating-linear-gradient(-45deg, rgba(118, 145, 182, 0.1), rgba(118, 145, 182, 0.1) 10px, rgba(94, 121, 160, 0.2) 10px, rgba(94, 121, 160, 0.2) 20px);
+
+  --sm-ai-sidebar-bg: #1a2331;
+  --sm-ai-sidebar-text: #e5ebf5;
+  --sm-ai-sidebar-btn-bg: #1f2a3a;
+  --sm-ai-sidebar-btn-border: #35455b;
+  --sm-ai-sidebar-btn-text: #e5ebf5;
+  --sm-ai-sidebar-shortcut-text: #9ba7bb;
+  --sm-ai-sidebar-icon-border: #41526b;
+  --sm-ai-sidebar-group-title: #9ba7bb;
+  --sm-ai-sidebar-item-text: #e5ebf5;
+  --sm-ai-sidebar-item-hover-bg: #223044;
+  --sm-ai-sidebar-item-hover-border: #40536d;
+  --sm-ai-sidebar-item-active-bg: #263758;
+  --sm-ai-sidebar-item-active-border: #5b8ff9;
+  --sm-ai-sidebar-menu-shadow: 0 10px 24px rgba(2, 6, 23, 0.45);
+  --sm-ai-sidebar-danger-text: #ff8f8f;
+}

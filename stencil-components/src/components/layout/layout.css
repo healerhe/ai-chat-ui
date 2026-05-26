@@ -1,0 +1,14 @@
+:host {
+  display: block;
+}
+
+:host(.layout) {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+:host(.layout-has-sider) {
+  flex-direction: row;
+}

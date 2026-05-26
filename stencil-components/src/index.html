@@ -1,0 +1,256 @@
+<!doctype html>
+<html dir="ltr" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0"
+    />
+    <title>Stencil Components</title>
+    <link rel="stylesheet" href="/build/stencil-components.css" />
+    <script type="module" src="/build/stencil-components.esm.js"></script>
+    <script nomodule src="/build/stencil-components.js"></script>
+
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        padding: 20px;
+        background: #f5f5f5;
+      }
+      .demo-section {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      h2 {
+        color: #333;
+        margin-bottom: 16px;
+      }
+      .button-group {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .card-group {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+      /* Layout Demo Styles */
+      .layout-demo {
+        border: 1px solid #ddd;
+      }
+      .layout-demo sm-wc-layout-header,
+      .layout-demo sm-wc-layout-footer {
+        text-align: center;
+      }
+      .layout-demo sm-wc-layout-content {
+        text-align: center;
+      }
+      .layout-demo sm-wc-layout-sider {
+        text-align: center;
+      }
+      /* Theme Switcher */
+      .theme-switcher {
+        display: flex;
+        gap: 12px;
+        padding: 16px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        align-items: center;
+      }
+      .theme-btn {
+        padding: 8px 16px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        background: #fff;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .theme-btn:hover {
+        border-color: #1890ff;
+        color: #1890ff;
+      }
+      .theme-btn.active {
+        background: #1890ff;
+        color: #fff;
+        border-color: #1890ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="demo-section">
+      <h2>按钮组件 (Button)</h2>
+      <div class="button-group">
+        <sm-wc-button type="primary">主要按钮</sm-wc-button>
+        <sm-wc-button type="secondary">次要按钮</sm-wc-button>
+        <sm-wc-button type="danger">危险按钮</sm-wc-button>
+        <sm-wc-button type="default">默认按钮</sm-wc-button>
+      </div>
+      <div class="button-group" style="margin-top: 16px">
+        <sm-wc-button size="small">小按钮</sm-wc-button>
+        <sm-wc-button size="medium">中按钮</sm-wc-button>
+        <sm-wc-button size="large">大按钮</sm-wc-button>
+      </div>
+      <div class="button-group" style="margin-top: 16px">
+        <sm-wc-button disabled>禁用按钮</sm-wc-button>
+        <sm-wc-button loading>加载中</sm-wc-button>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <h2>卡片组件 (Card)</h2>
+      <div class="card-group">
+        <sm-wc-card
+          heading="基础卡片"
+          subheading="这是一段副标题描述"
+          width="300px"
+        >
+          <p>这是卡片的主要内容区域，可以放置任意 HTML 内容。</p>
+        </sm-wc-card>
+
+        <sm-wc-card heading="悬浮卡片" hoverable width="300px">
+          <p>鼠标悬浮在这张卡片上时会有抬起效果。</p>
+        </sm-wc-card>
+
+        <sm-wc-card heading="带底部插槽" width="300px">
+          <p>卡片内容</p>
+          <div slot="footer">
+            <sm-wc-button type="primary" size="small">操作按钮</sm-wc-button>
+          </div>
+        </sm-wc-card>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <h2>布局组件 (Layout)</h2>
+
+      <!-- 典型页面布局 -->
+      <div class="layout-demo">
+        <sm-wc-layout>
+          <sm-wc-layout-header>Header</sm-wc-layout-header>
+          <sm-wc-layout-content>Content</sm-wc-layout-content>
+          <sm-wc-layout-footer>Footer</sm-wc-layout-footer>
+        </sm-wc-layout>
+      </div>
+
+      <!-- 带侧边栏的布局 -->
+      <div class="layout-demo" style="height: 400px">
+        <sm-wc-layout has-sider>
+          <sm-wc-layout-sider width="200px" style="background: #001529;">
+            <div style="color: #fff; padding: 16px; text-align: center;">Sider</div>
+          </sm-wc-layout-sider>
+          <sm-wc-layout>
+            <sm-wc-layout-header style="background: #1890ff; color: #fff;">Header</sm-wc-layout-header>
+            <sm-wc-layout-content style="background: #fff;">Content</sm-wc-layout-content>
+            <sm-wc-layout-footer style="background: #fafafa;">Footer</sm-wc-layout-footer>
+          </sm-wc-layout>
+        </sm-wc-layout>
+      </div>
+
+      <!-- 可折叠侧边栏 -->
+      <div class="layout-demo" style="height: 400px">
+        <sm-wc-layout has-sider>
+          <sm-wc-layout-sider collapsible collapsed-width="80" width="200px" style="background: #001529;">
+            <div style="color: #fff; padding: 16px; text-align: center;">Sider</div>
+          </sm-wc-layout-sider>
+          <sm-wc-layout>
+            <sm-wc-layout-header style="background: #1890ff; color: #fff;">Header</sm-wc-layout-header>
+            <sm-wc-layout-content style="background: #fff;">Click the arrow to collapse the sider</sm-wc-layout-content>
+          </sm-wc-layout>
+        </sm-wc-layout>
+      </div>
+
+      <!-- 亮色主题侧边栏 -->
+      <div class="layout-demo" style="height: 300px">
+        <sm-wc-layout has-sider>
+          <sm-wc-layout-sider width="200px" style="background: #f0f2f5;">
+            <div style="padding: 16px; text-align: center;">Light Sider</div>
+          </sm-wc-layout-sider>
+          <sm-wc-layout>
+            <sm-wc-layout-header style="background: #fff; color: rgba(0,0,0,0.85); height: 48px;">Header (48px)</sm-wc-layout-header>
+            <sm-wc-layout-content style="background: #fff;">Content</sm-wc-layout-content>
+          </sm-wc-layout>
+        </sm-wc-layout>
+      </div>
+    </div>
+
+    <!-- 默认布局组件 -->
+    <div class="demo-section" style="margin-top: 40px">
+      <h2>默认布局组件 (Layout Default)</h2>
+
+      <!-- 三列默认布局 -->
+      <div class="layout-demo" style="height: 500px">
+        <sm-wc-default-layout title="管理系统">
+          <div slot="left">
+            <p style="padding: 16px; text-align: center">左侧菜单</p>
+            <ul style="list-style: none; padding: 0 16px; margin: 0">
+              <li
+                style="
+                  padding: 12px 0;
+                  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                "
+              >
+                首页
+              </li>
+              <li
+                style="
+                  padding: 12px 0;
+                  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                "
+              >
+                用户管理
+              </li>
+              <li
+                style="
+                  padding: 12px 0;
+                  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                "
+              >
+                系统设置
+              </li>
+            </ul>
+          </div>
+          <div slot="right">
+            <p style="padding: 16px; text-align: center">右侧工具栏</p>
+          </div>
+
+          <!-- 中间内容 -->
+          <h3 style="margin: 0 0 16px 0">欢迎使用</h3>
+          <p>这是主内容区域，可以放置页面主体内容。</p>
+
+          <div slot="footer">© 2026 管理系统 - All Rights Reserved</div>
+
+          <!-- Header 右侧内容 -->
+          <div slot="header">
+            <sm-wc-button type="primary" size="small">用户头像</sm-wc-button>
+          </div>
+        </sm-wc-default-layout>
+      </div>
+
+      <!-- 带 Logo 的布局 -->
+      <div class="layout-demo" style="height: 400px; margin-top: 20px">
+        <sm-wc-default-layout
+          logo="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%2310b981' width='100' height='100' rx='20'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E"
+          title="带 Logo 的布局"
+        >
+          <!-- Header 右侧内容 -->
+          <div slot="header">
+            <sm-wc-button type="primary">用户头像</sm-wc-button>
+          </div>
+          <div slot="left">
+            <p style="padding: 16px; text-align: center">侧边栏</p>
+          </div>
+          <div slot="right">
+            <p style="padding: 16px; text-align: center">工具栏</p>
+          </div>
+          <p>主内容区域</p>
+          <div slot="footer">页脚内容</div>
+        </sm-wc-default-layout>
+      </div>
+    </div>
+  </body>
+</html>

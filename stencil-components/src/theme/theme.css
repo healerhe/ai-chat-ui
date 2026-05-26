@@ -1,0 +1,131 @@
+/**
+ * 布局主题变量 - Ant Design 风格
+ * 支持通过 CSS 变量自定义主题
+ */
+
+/* 浅色主题（默认） */
+:root,
+[data-theme="light"] {
+  /* 品牌色 */
+  --sm-color-primary: #1890ff;
+  --sm-color-success: #52c41a;
+  --sm-color-warning: #faad14;
+  --sm-color-error: #f5222d;
+  --sm-color-info: #1890ff;
+
+  /* 文字色 */
+  --sm-color-text: rgba(0, 0, 0, 0.85);
+  --sm-color-text-secondary: rgba(0, 0, 0, 0.45);
+  --sm-color-text-disabled: rgba(0, 0, 0, 0.25);
+  --sm-color-text-inverse: #fff;
+
+  /* 背景色 */
+  --sm-color-bg: #fff;
+  --sm-color-bg-container: #fff;
+  --sm-color-bg-elevated: #fff;
+  --sm-color-bg-layout: #f0f2f5;
+  --sm-color-bg-hover: rgba(0, 0, 0, 0.04);
+  --sm-color-bg-active: rgba(0, 0, 0, 0.06);
+
+  /* 交互状态色 */
+  --sm-color-primary-hover: #40a9ff;
+  --sm-color-primary-active: #096dd9;
+  --sm-color-secondary: #6c757d;
+  --sm-color-secondary-hover: #5a6268;
+  --sm-color-danger: #ff4d4f;
+  --sm-color-danger-hover: #ff7875;
+
+  /* 按钮尺寸 */
+  --sm-btn-padding-sm: 4px 12px;
+  --sm-btn-padding-md: 6px 16px;
+  --sm-btn-padding-lg: 8px 20px;
+  --sm-btn-font-size-sm: 12px;
+  --sm-btn-font-size-md: 14px;
+  --sm-btn-font-size-lg: 16px;
+
+  /* 边框 */
+  --sm-color-border: #d9d9d9; 
+  --sm-color-border-secondary: #f0f0f0;
+  /* 圆角 */
+  --sm-border-radius: 2px;
+  --sm-border-radius-lg: 4px;
+
+  /* 间距 */
+  --sm-padding: 16px;
+  --sm-padding-lg: 24px;
+
+  /* 阴影 */
+  --sm-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --sm-box-shadow-header: 0px 1px 0px 0px rgba(0, 0, 0, 0.12);
+
+  /* 字体 */
+  --sm-font-size: 14px;
+  --sm-font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* 深色主题 */
+[data-theme="dark"] {
+  /* 品牌色 */
+  --sm-color-primary: #1890ff;
+  --sm-color-success: #52c41a;
+  --sm-color-warning: #faad14;
+  --sm-color-error: #f5222d;
+  --sm-color-info: #1890ff;
+
+  /* 文字色 */
+  --sm-color-text: #fff;
+  --sm-color-text-secondary: rgba(255, 255, 255, 0.65);
+  --sm-color-text-disabled: rgba(255, 255, 255, 0.25);
+  --sm-color-text-inverse: #001529;
+
+  /* 背景色 */
+  --sm-color-bg: #001529;
+  --sm-color-bg-container: #001529;
+  --sm-color-bg-elevated: #1f1f1f;
+  --sm-color-bg-layout: #000c17;
+  --sm-color-bg-hover: rgba(255, 255, 255, 0.08);
+  --sm-color-bg-active: rgba(255, 255, 255, 0.12);
+
+  /* 交互状态色 */
+  --sm-color-primary-hover: #40a9ff;
+  --sm-color-primary-active: #096dd9;
+  --sm-color-secondary: #6c757d;
+  --sm-color-secondary-hover: #5a6268;
+  --sm-color-danger: #ff4d4f;
+  --sm-color-danger-hover: #ff7875;
+
+  /* 按钮尺寸 */
+  --sm-btn-padding-sm: 4px 12px;
+  --sm-btn-padding-md: 6px 16px;
+  --sm-btn-padding-lg: 8px 20px;
+  --sm-btn-font-size-sm: 12px;
+  --sm-btn-font-size-md: 14px;
+  --sm-btn-font-size-lg: 16px;
+
+  /* 边框 */
+  --sm-color-border: rgba(255, 255, 255, 0.1);
+  --sm-color-border-secondary: rgba(255, 255, 255, 0.05);
+
+  /* 圆角 */
+  --sm-border-radius: 2px;
+  --sm-border-radius-lg: 4px;
+
+  /* 间距 */
+  --sm-padding: 16px;
+  --sm-padding-lg: 24px;
+
+  /* 阴影 */
+  --sm-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --sm-box-shadow-header: 0px 1px 0px 0px rgba(0, 0, 0, 0.15);
+
+  /* 字体 */
+  --sm-font-size: 14px;
+  --sm-font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+
+}

@@ -1,0 +1,9 @@
+:host {
+  display: block;
+}
+
+:host(.layout-content) {
+  flex: 1;
+  padding: var(--sm-padding-lg);
+  overflow: auto;
+}
